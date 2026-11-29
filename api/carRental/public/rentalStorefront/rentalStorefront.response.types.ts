@@ -84,6 +84,22 @@ export type RentalStorefrontCar = {
     fuelType: (typeof VEHICLE_FUEL_TYPES)[number];
 };
 
+/**
+ * A model a class is booked with, listed as a car of its own (D214): "Fiat Panda", at the class's price. Booking it books
+ * the class, so the customer gets this model or a similar car; the site says so on the card and before booking.
+ */
+export type RentalStorefrontModel = {
+    /** The class it books. */
+    category: string;
+    title: string;
+    make: string;
+    model: string;
+    /** A listing photo of one of its cars, else the class's. */
+    image?: string;
+    /** How many of the class's cars are this model. */
+    count: number;
+};
+
 /** Everything the public site needs to render before the first search. */
 export type RentalStorefrontConfigResponse = {
     data: {
@@ -108,6 +124,8 @@ export type RentalStorefrontConfigResponse = {
         /** Every public group, classes and the groups that only head cars rented on their own. */
         categories: RentalStorefrontCategory[];
         cars: RentalStorefrontCar[];
+        /** The classes' cars by model (D214), each listed like a car beside the cars rented on their own. */
+        models: RentalStorefrontModel[];
         extras: RentalStorefrontExtra[];
     };
 };
@@ -120,7 +138,7 @@ export type RentalSearchResponse = {
         pickupAt: string;
         returnAt: string;
         /** The groups booked as a class. */
-        results: {category: RentalStorefrontCategory; available: boolean; quote: RentalQuote}[];
+        results: {category: RentalStorefrontCategory; available: boolean; quote: RentalQuote; models: RentalStorefrontModel[]}[];
         /**
          * The cars rented on their own, free for the trip and at the pickup branch then (or brought there for the
          * transfer fee in the quote, when the company allows it).
