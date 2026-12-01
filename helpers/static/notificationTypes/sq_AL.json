@@ -4,25 +4,25 @@
     "codes": {
       "RENTAL_RESERVATION_NEW": {
         "title": "Rezervim i ri qiraje",
-        "description": "Dërgohet kur një klient rezervon një makinë online dhe rezervimi konfirmohet, menjëherë ose kur mbërrin pagesa online. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave.",
+        "description": "Dërgohet kur një klient rezervon një makinë online dhe rezervimi konfirmohet, menjëherë ose kur mbërrin pagesa online. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave, ose përndryshe administratorët dhe menaxherët e qirasë.",
         "message": "Rezervim i ri qiraje {number} ({category})",
         "link": "/carRental/reservations?open={reservationId}"
       },
       "RENTAL_RESERVATION_CANCELLED": {
         "title": "Rezervimi u anulua nga klienti",
-        "description": "Dërgohet kur një klient e anulon vetë rezervimin online; anulimet nga stafi juaj nuk dërgojnë asgjë. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave.",
+        "description": "Dërgohet kur një klient e anulon vetë rezervimin online; anulimet nga stafi juaj nuk dërgojnë asgjë. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave, ose përndryshe administratorët dhe menaxherët e qirasë.",
         "message": "Rezervimi i qirasë {number} u anulua nga klienti",
         "link": "/carRental/reservations?open={reservationId}"
       },
       "VEHICLE_INSURANCE_EXPIRING": {
         "title": "Sigurimi po skadon",
-        "description": "Dërgohet një herë, 30 ditë para se të skadojë sigurimi i një makine, përveç kur është rinovuar tashmë. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave.",
+        "description": "Dërgohet një herë, 30 ditë para se të skadojë sigurimi i një makine, përveç kur është rinovuar tashmë. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave, ose përndryshe administratorët dhe menaxherët e qirasë.",
         "message": "Sigurimi {policy} ({insurer}) i {plate} skadon më {expiresOn}",
         "link": "/carRental/insurance?open={recordId}"
       },
       "VEHICLE_DOCUMENT_EXPIRING": {
         "title": "Dokumenti i makinës po skadon",
-        "description": "Dërgohet një herë, 30 ditë para se të skadojë një dokument i makinës (leja e qarkullimit, kontrolli teknik, shkarkimet, taksa rrugore ose karta jeshile), përveç kur është rinovuar. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave.",
+        "description": "Dërgohet një herë, 30 ditë para se të skadojë një dokument i makinës (leja e qarkullimit, kontrolli teknik, shkarkimet, taksa rrugore ose karta jeshile), përveç kur është rinovuar. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave, ose përndryshe administratorët dhe menaxherët e qirasë.",
         "message": "Një dokument i {plate} skadon më {expiresOn}",
         "variants": {
           "registration": "Leja e qarkullimit e {plate} skadon më {expiresOn}",
@@ -35,7 +35,7 @@
       },
       "VEHICLE_SERVICE_DUE": {
         "title": "Servisi është në afat",
-        "description": "Dërgohet një herë kur një makinë duhet të shkojë në servis brenda 14 ditëve ose 1000 km. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave.",
+        "description": "Dërgohet një herë kur një makinë duhet të shkojë në servis brenda 14 ditëve ose 1000 km. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave, ose përndryshe administratorët dhe menaxherët e qirasë.",
         "message": "{plate} duhet të shkojë në servis",
         "variants": {
           "date": "{plate} duhet të shkojë në servis deri më {dueOn}",
@@ -46,13 +46,13 @@
       },
       "VEHICLE_INSURANCE_EXPIRED": {
         "title": "Sigurimi ka skaduar",
-        "description": "Dërgohet kur sigurimi i një makine ka skaduar pa u rinovuar: makina nuk mund të dorëzohet derisa të sigurohet përsëri. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave.",
+        "description": "Dërgohet kur sigurimi i një makine ka skaduar pa u rinovuar: makina nuk mund të dorëzohet derisa të sigurohet përsëri. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave, ose përndryshe administratorët dhe menaxherët e qirasë.",
         "message": "Sigurimi {policy} i {plate} ka skaduar pa u rinovuar: makina nuk mund të dorëzohet",
         "link": "/carRental/insurance?open={recordId}"
       },
       "VEHICLE_DOCUMENT_EXPIRED": {
         "title": "Dokumenti i makinës ka skaduar",
-        "description": "Dërgohet kur një dokument i makinës ka skaduar pa u rinovuar: makina nuk mund të dorëzohet derisa dokumenti të rinovohet. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave.",
+        "description": "Dërgohet kur një dokument i makinës ka skaduar pa u rinovuar: makina nuk mund të dorëzohet derisa dokumenti të rinovohet. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave, ose përndryshe administratorët dhe menaxherët e qirasë.",
         "message": "Një dokument i {plate} ka skaduar pa u rinovuar",
         "variants": {
           "registration": "Leja e qarkullimit e {plate} ka skaduar pa u rinovuar",
@@ -65,7 +65,7 @@
       },
       "VEHICLE_DAMAGE_REPORTED": {
         "title": "U raportua dëmtim",
-        "description": "Dërgohet kur regjistrohet një dëmtim i ri në një makinë, me dorë ose gjatë kontrollit në marrje ose në kthim. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave.",
+        "description": "Dërgohet kur regjistrohet një dëmtim i ri në një makinë, me dorë ose gjatë kontrollit në marrje ose në kthim. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave, ose përndryshe administratorët dhe menaxherët e qirasë.",
         "message": "U raportua dëmtim i ri në {plate}",
         "variants": {
           "minor": "U raportua dëmtim i lehtë i ri në {plate}",
@@ -76,7 +76,7 @@
       },
       "VEHICLE_FINE_DUE": {
         "title": "Gjoba në afat",
-        "description": "Dërgohet një herë kur një gjobë që kompania juaj duhet ta paguajë është ende e papaguar dhe skadon brenda 7 ditëve. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave.",
+        "description": "Dërgohet një herë kur një gjobë që kompania juaj duhet ta paguajë është ende e papaguar dhe skadon brenda 7 ditëve. E marrin punonjësit e zgjedhur për njoftime te cilësimet e qirasë së makinave, ose përndryshe administratorët dhe menaxherët e qirasë.",
         "message": "Gjoba {reference} ({authority}) e {plate} skadon më {dueOn} dhe nuk është paguar",
         "link": "/carRental/fines?open={recordId}"
       }

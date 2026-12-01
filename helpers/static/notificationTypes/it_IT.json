@@ -4,25 +4,25 @@
     "codes": {
       "RENTAL_RESERVATION_NEW": {
         "title": "Nuova prenotazione di noleggio",
-        "description": "Inviata quando un cliente prenota un veicolo online e la prenotazione è confermata, subito o all'arrivo del pagamento online. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio.",
+        "description": "Inviata quando un cliente prenota un veicolo online e la prenotazione è confermata, subito o all'arrivo del pagamento online. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio, altrimenti gli amministratori e i responsabili noleggio.",
         "message": "Nuova prenotazione di noleggio {number} ({category})",
         "link": "/carRental/reservations?open={reservationId}"
       },
       "RENTAL_RESERVATION_CANCELLED": {
         "title": "Prenotazione annullata dal cliente",
-        "description": "Inviata quando un cliente annulla da sé la sua prenotazione online; gli annullamenti fatti dal tuo personale non inviano nulla. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio.",
+        "description": "Inviata quando un cliente annulla da sé la sua prenotazione online; gli annullamenti fatti dal tuo personale non inviano nulla. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio, altrimenti gli amministratori e i responsabili noleggio.",
         "message": "La prenotazione di noleggio {number} è stata annullata dal cliente",
         "link": "/carRental/reservations?open={reservationId}"
       },
       "VEHICLE_INSURANCE_EXPIRING": {
         "title": "Assicurazione in scadenza",
-        "description": "Inviata una volta, 30 giorni prima della scadenza dell'assicurazione di un veicolo, salvo se già rinnovata. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio.",
+        "description": "Inviata una volta, 30 giorni prima della scadenza dell'assicurazione di un veicolo, salvo se già rinnovata. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio, altrimenti gli amministratori e i responsabili noleggio.",
         "message": "L'assicurazione {policy} ({insurer}) di {plate} scade il {expiresOn}",
         "link": "/carRental/insurance?open={recordId}"
       },
       "VEHICLE_DOCUMENT_EXPIRING": {
         "title": "Documento del veicolo in scadenza",
-        "description": "Inviata una volta, 30 giorni prima della scadenza di un documento del veicolo (carta di circolazione, revisione, emissioni, tassa di circolazione o carta verde), salvo se già rinnovato. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio.",
+        "description": "Inviata una volta, 30 giorni prima della scadenza di un documento del veicolo (carta di circolazione, revisione, emissioni, tassa di circolazione o carta verde), salvo se già rinnovato. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio, altrimenti gli amministratori e i responsabili noleggio.",
         "message": "Un documento di {plate} scade il {expiresOn}",
         "variants": {
           "registration": "La carta di circolazione di {plate} scade il {expiresOn}",
@@ -35,7 +35,7 @@
       },
       "VEHICLE_SERVICE_DUE": {
         "title": "Tagliando in scadenza",
-        "description": "Inviata una volta quando un veicolo deve fare il tagliando entro 14 giorni o 1000 km. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio.",
+        "description": "Inviata una volta quando un veicolo deve fare il tagliando entro 14 giorni o 1000 km. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio, altrimenti gli amministratori e i responsabili noleggio.",
         "message": "{plate} deve fare il tagliando",
         "variants": {
           "date": "{plate} deve fare il tagliando entro il {dueOn}",
@@ -46,13 +46,13 @@
       },
       "VEHICLE_INSURANCE_EXPIRED": {
         "title": "Assicurazione scaduta",
-        "description": "Inviata quando l'assicurazione di un veicolo è scaduta senza rinnovo: il veicolo non può essere consegnato finché non è di nuovo assicurato. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio.",
+        "description": "Inviata quando l'assicurazione di un veicolo è scaduta senza rinnovo: il veicolo non può essere consegnato finché non è di nuovo assicurato. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio, altrimenti gli amministratori e i responsabili noleggio.",
         "message": "L'assicurazione {policy} di {plate} è scaduta senza rinnovo: il veicolo non può essere consegnato",
         "link": "/carRental/insurance?open={recordId}"
       },
       "VEHICLE_DOCUMENT_EXPIRED": {
         "title": "Documento del veicolo scaduto",
-        "description": "Inviata quando un documento del veicolo è scaduto senza rinnovo: il veicolo non può essere consegnato finché il documento non è rinnovato. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio.",
+        "description": "Inviata quando un documento del veicolo è scaduto senza rinnovo: il veicolo non può essere consegnato finché il documento non è rinnovato. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio, altrimenti gli amministratori e i responsabili noleggio.",
         "message": "Un documento di {plate} è scaduto senza rinnovo",
         "variants": {
           "registration": "La carta di circolazione di {plate} è scaduta senza rinnovo",
@@ -65,7 +65,7 @@
       },
       "VEHICLE_DAMAGE_REPORTED": {
         "title": "Danno segnalato",
-        "description": "Inviata quando viene registrato un nuovo danno su un veicolo, a mano o durante il controllo al ritiro o alla riconsegna. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio.",
+        "description": "Inviata quando viene registrato un nuovo danno su un veicolo, a mano o durante il controllo al ritiro o alla riconsegna. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio, altrimenti gli amministratori e i responsabili noleggio.",
         "message": "Nuovo danno segnalato su {plate}",
         "variants": {
           "minor": "Nuovo danno lieve segnalato su {plate}",
@@ -76,7 +76,7 @@
       },
       "VEHICLE_FINE_DUE": {
         "title": "Multa in scadenza",
-        "description": "Inviata una volta quando una multa che la tua azienda deve pagare è ancora da pagare e scade entro 7 giorni. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio.",
+        "description": "Inviata una volta quando una multa che la tua azienda deve pagare è ancora da pagare e scade entro 7 giorni. La riceve il personale scelto per gli avvisi nelle impostazioni dell'autonoleggio, altrimenti gli amministratori e i responsabili noleggio.",
         "message": "La multa {reference} ({authority}) di {plate} scade il {dueOn} e non è pagata",
         "link": "/carRental/fines?open={recordId}"
       }

@@ -4,25 +4,25 @@
     "codes": {
       "RENTAL_RESERVATION_NEW": {
         "title": "Neue Mietbuchung",
-        "description": "Wird gesendet, wenn ein Kunde online ein Fahrzeug bucht und die Buchung bestätigt ist, sofort oder nach Eingang der Online-Zahlung. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind.",
+        "description": "Wird gesendet, wenn ein Kunde online ein Fahrzeug bucht und die Buchung bestätigt ist, sofort oder nach Eingang der Online-Zahlung. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind, sonst an die Administratoren und die Leitung Autovermietung.",
         "message": "Neue Mietbuchung {number} ({category})",
         "link": "/carRental/reservations?open={reservationId}"
       },
       "RENTAL_RESERVATION_CANCELLED": {
         "title": "Buchung vom Kunden storniert",
-        "description": "Wird gesendet, wenn ein Kunde seine Buchung selbst online storniert; Stornierungen durch Ihre Mitarbeitenden lösen nichts aus. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind.",
+        "description": "Wird gesendet, wenn ein Kunde seine Buchung selbst online storniert; Stornierungen durch Ihre Mitarbeitenden lösen nichts aus. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind, sonst an die Administratoren und die Leitung Autovermietung.",
         "message": "Mietbuchung {number} wurde vom Kunden storniert",
         "link": "/carRental/reservations?open={reservationId}"
       },
       "VEHICLE_INSURANCE_EXPIRING": {
         "title": "Versicherung läuft ab",
-        "description": "Wird einmal gesendet, 30 Tage bevor die Versicherung eines Fahrzeugs abläuft, ausser sie wurde schon erneuert. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind.",
+        "description": "Wird einmal gesendet, 30 Tage bevor die Versicherung eines Fahrzeugs abläuft, ausser sie wurde schon erneuert. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind, sonst an die Administratoren und die Leitung Autovermietung.",
         "message": "Versicherung {policy} ({insurer}) von {plate} läuft am {expiresOn} ab",
         "link": "/carRental/insurance?open={recordId}"
       },
       "VEHICLE_DOCUMENT_EXPIRING": {
         "title": "Fahrzeugdokument läuft ab",
-        "description": "Wird einmal gesendet, 30 Tage bevor ein Fahrzeugdokument abläuft (Fahrzeugausweis, Motorfahrzeugkontrolle, Abgaswartung, Motorfahrzeugsteuer oder grüne Karte), ausser es wurde schon erneuert. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind.",
+        "description": "Wird einmal gesendet, 30 Tage bevor ein Fahrzeugdokument abläuft (Fahrzeugausweis, Motorfahrzeugkontrolle, Abgaswartung, Motorfahrzeugsteuer oder grüne Karte), ausser es wurde schon erneuert. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind, sonst an die Administratoren und die Leitung Autovermietung.",
         "message": "Ein Dokument von {plate} läuft am {expiresOn} ab",
         "variants": {
           "registration": "Der Fahrzeugausweis von {plate} läuft am {expiresOn} ab",
@@ -35,7 +35,7 @@
       },
       "VEHICLE_SERVICE_DUE": {
         "title": "Service fällig",
-        "description": "Wird einmal gesendet, wenn ein Fahrzeug innerhalb von 14 Tagen oder 1000 km zum Service muss. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind.",
+        "description": "Wird einmal gesendet, wenn ein Fahrzeug innerhalb von 14 Tagen oder 1000 km zum Service muss. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind, sonst an die Administratoren und die Leitung Autovermietung.",
         "message": "{plate} muss zum Service",
         "variants": {
           "date": "{plate} muss bis {dueOn} zum Service",
@@ -46,13 +46,13 @@
       },
       "VEHICLE_INSURANCE_EXPIRED": {
         "title": "Versicherung abgelaufen",
-        "description": "Wird gesendet, wenn die Versicherung eines Fahrzeugs ohne Erneuerung abgelaufen ist: das Fahrzeug kann erst wieder übergeben werden, wenn es versichert ist. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind.",
+        "description": "Wird gesendet, wenn die Versicherung eines Fahrzeugs ohne Erneuerung abgelaufen ist: das Fahrzeug kann erst wieder übergeben werden, wenn es versichert ist. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind, sonst an die Administratoren und die Leitung Autovermietung.",
         "message": "Versicherung {policy} von {plate} ist abgelaufen und wurde nicht erneuert: das Fahrzeug kann nicht übergeben werden",
         "link": "/carRental/insurance?open={recordId}"
       },
       "VEHICLE_DOCUMENT_EXPIRED": {
         "title": "Fahrzeugdokument abgelaufen",
-        "description": "Wird gesendet, wenn ein Fahrzeugdokument ohne Erneuerung abgelaufen ist: das Fahrzeug kann erst wieder übergeben werden, wenn es erneuert ist. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind.",
+        "description": "Wird gesendet, wenn ein Fahrzeugdokument ohne Erneuerung abgelaufen ist: das Fahrzeug kann erst wieder übergeben werden, wenn es erneuert ist. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind, sonst an die Administratoren und die Leitung Autovermietung.",
         "message": "Ein Dokument von {plate} ist abgelaufen und wurde nicht erneuert",
         "variants": {
           "registration": "Der Fahrzeugausweis von {plate} ist abgelaufen und wurde nicht erneuert",
@@ -65,7 +65,7 @@
       },
       "VEHICLE_DAMAGE_REPORTED": {
         "title": "Schaden gemeldet",
-        "description": "Wird gesendet, wenn an einem Fahrzeug ein neuer Schaden erfasst wird, von Hand oder bei der Kontrolle bei Abholung oder Rückgabe. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind.",
+        "description": "Wird gesendet, wenn an einem Fahrzeug ein neuer Schaden erfasst wird, von Hand oder bei der Kontrolle bei Abholung oder Rückgabe. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind, sonst an die Administratoren und die Leitung Autovermietung.",
         "message": "Neuer Schaden an {plate} gemeldet",
         "variants": {
           "minor": "Neuer leichter Schaden an {plate} gemeldet",
@@ -76,7 +76,7 @@
       },
       "VEHICLE_FINE_DUE": {
         "title": "Busse fällig",
-        "description": "Wird einmal gesendet, wenn eine Busse, die Ihre Firma bezahlen muss, noch offen und innerhalb von 7 Tagen fällig ist. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind.",
+        "description": "Wird einmal gesendet, wenn eine Busse, die Ihre Firma bezahlen muss, noch offen und innerhalb von 7 Tagen fällig ist. Geht an die Mitarbeitenden, die in den Einstellungen der Autovermietung für Benachrichtigungen ausgewählt sind, sonst an die Administratoren und die Leitung Autovermietung.",
         "message": "Busse {reference} ({authority}) von {plate} ist am {dueOn} fällig und nicht bezahlt",
         "link": "/carRental/fines?open={recordId}"
       }

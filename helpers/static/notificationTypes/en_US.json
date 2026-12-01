@@ -4,25 +4,25 @@
     "codes": {
       "RENTAL_RESERVATION_NEW": {
         "title": "New rental booking",
-        "description": "Sent when a customer books a car online and the booking is confirmed, right away or once the online payment arrives. Goes to the staff chosen for alerts in the car rental settings.",
+        "description": "Sent when a customer books a car online and the booking is confirmed, right away or once the online payment arrives. Goes to the staff chosen for alerts in the car rental settings, or else the admins and Rental Managers.",
         "message": "New rental booking {number} ({category})",
         "link": "/carRental/reservations?open={reservationId}"
       },
       "RENTAL_RESERVATION_CANCELLED": {
         "title": "Booking cancelled by the customer",
-        "description": "Sent when a customer cancels their own booking online; bookings your staff cancel send nothing. Goes to the staff chosen for alerts in the car rental settings.",
+        "description": "Sent when a customer cancels their own booking online; bookings your staff cancel send nothing. Goes to the staff chosen for alerts in the car rental settings, or else the admins and Rental Managers.",
         "message": "Rental booking {number} was cancelled by the customer",
         "link": "/carRental/reservations?open={reservationId}"
       },
       "VEHICLE_INSURANCE_EXPIRING": {
         "title": "Insurance expiring",
-        "description": "Sent once, 30 days before a car's insurance policy expires, unless it was already renewed. Goes to the staff chosen for alerts in the car rental settings.",
+        "description": "Sent once, 30 days before a car's insurance policy expires, unless it was already renewed. Goes to the staff chosen for alerts in the car rental settings, or else the admins and Rental Managers.",
         "message": "Insurance {policy} ({insurer}) of {plate} expires on {expiresOn}",
         "link": "/carRental/insurance?open={recordId}"
       },
       "VEHICLE_DOCUMENT_EXPIRING": {
         "title": "Car document expiring",
-        "description": "Sent once, 30 days before a car document expires (registration, inspection, emissions test, road tax or green card), unless already renewed. Goes to the staff chosen for alerts in the car rental settings.",
+        "description": "Sent once, 30 days before a car document expires (registration, inspection, emissions test, road tax or green card), unless already renewed. Goes to the staff chosen for alerts in the car rental settings, or else the admins and Rental Managers.",
         "message": "A document of {plate} expires on {expiresOn}",
         "variants": {
           "registration": "The registration of {plate} expires on {expiresOn}",
@@ -35,7 +35,7 @@
       },
       "VEHICLE_SERVICE_DUE": {
         "title": "Service due",
-        "description": "Sent once when a car is due for service within 14 days or 1,000 km. Goes to the staff chosen for alerts in the car rental settings.",
+        "description": "Sent once when a car is due for service within 14 days or 1,000 km. Goes to the staff chosen for alerts in the car rental settings, or else the admins and Rental Managers.",
         "message": "{plate} is due for service",
         "variants": {
           "date": "{plate} is due for service by {dueOn}",
@@ -46,13 +46,13 @@
       },
       "VEHICLE_INSURANCE_EXPIRED": {
         "title": "Insurance expired",
-        "description": "Sent when a car's insurance policy has expired with no renewal: the car cannot be handed over until it is insured again. Goes to the staff chosen for alerts in the car rental settings.",
+        "description": "Sent when a car's insurance policy has expired with no renewal: the car cannot be handed over until it is insured again. Goes to the staff chosen for alerts in the car rental settings, or else the admins and Rental Managers.",
         "message": "Insurance {policy} of {plate} has expired with no renewal: the car cannot be handed over",
         "link": "/carRental/insurance?open={recordId}"
       },
       "VEHICLE_DOCUMENT_EXPIRED": {
         "title": "Car document expired",
-        "description": "Sent when a car document has expired with no renewal: the car cannot be handed over until the document is renewed. Goes to the staff chosen for alerts in the car rental settings.",
+        "description": "Sent when a car document has expired with no renewal: the car cannot be handed over until the document is renewed. Goes to the staff chosen for alerts in the car rental settings, or else the admins and Rental Managers.",
         "message": "A document of {plate} has expired with no renewal",
         "variants": {
           "registration": "The registration of {plate} has expired with no renewal",
@@ -65,7 +65,7 @@
       },
       "VEHICLE_DAMAGE_REPORTED": {
         "title": "Damage reported",
-        "description": "Sent when new damage is recorded on a car, by hand or during a pickup or return check. Goes to the staff chosen for alerts in the car rental settings.",
+        "description": "Sent when new damage is recorded on a car, by hand or during a pickup or return check. Goes to the staff chosen for alerts in the car rental settings, or else the admins and Rental Managers.",
         "message": "New damage reported on {plate}",
         "variants": {
           "minor": "New minor damage reported on {plate}",
@@ -76,7 +76,7 @@
       },
       "VEHICLE_FINE_DUE": {
         "title": "Fine due",
-        "description": "Sent once when a fine your company has to pay is still unpaid and due within 7 days. Goes to the staff chosen for alerts in the car rental settings.",
+        "description": "Sent once when a fine your company has to pay is still unpaid and due within 7 days. Goes to the staff chosen for alerts in the car rental settings, or else the admins and Rental Managers.",
         "message": "Fine {reference} ({authority}) of {plate} is due on {dueOn} and not paid",
         "link": "/carRental/fines?open={recordId}"
       }

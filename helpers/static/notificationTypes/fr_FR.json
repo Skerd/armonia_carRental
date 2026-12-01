@@ -4,25 +4,25 @@
     "codes": {
       "RENTAL_RESERVATION_NEW": {
         "title": "Nouvelle réservation de location",
-        "description": "Envoyée lorsqu'un client réserve un véhicule en ligne et que la réservation est confirmée, aussitôt ou à réception du paiement en ligne. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures.",
+        "description": "Envoyée lorsqu'un client réserve un véhicule en ligne et que la réservation est confirmée, aussitôt ou à réception du paiement en ligne. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures, sinon les administrateurs et les responsables de location.",
         "message": "Nouvelle réservation de location {number} ({category})",
         "link": "/carRental/reservations?open={reservationId}"
       },
       "RENTAL_RESERVATION_CANCELLED": {
         "title": "Réservation annulée par le client",
-        "description": "Envoyée lorsqu'un client annule lui-même sa réservation en ligne ; les annulations faites par votre personnel n'envoient rien. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures.",
+        "description": "Envoyée lorsqu'un client annule lui-même sa réservation en ligne ; les annulations faites par votre personnel n'envoient rien. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures, sinon les administrateurs et les responsables de location.",
         "message": "La réservation de location {number} a été annulée par le client",
         "link": "/carRental/reservations?open={reservationId}"
       },
       "VEHICLE_INSURANCE_EXPIRING": {
         "title": "Assurance arrivant à échéance",
-        "description": "Envoyée une fois, 30 jours avant l'expiration de l'assurance d'un véhicule, sauf si elle a déjà été renouvelée. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures.",
+        "description": "Envoyée une fois, 30 jours avant l'expiration de l'assurance d'un véhicule, sauf si elle a déjà été renouvelée. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures, sinon les administrateurs et les responsables de location.",
         "message": "L'assurance {policy} ({insurer}) de {plate} expire le {expiresOn}",
         "link": "/carRental/insurance?open={recordId}"
       },
       "VEHICLE_DOCUMENT_EXPIRING": {
         "title": "Document du véhicule arrivant à échéance",
-        "description": "Envoyée une fois, 30 jours avant l'expiration d'un document du véhicule (carte grise, contrôle technique, antipollution, taxe de circulation ou carte verte), sauf s'il a déjà été renouvelé. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures.",
+        "description": "Envoyée une fois, 30 jours avant l'expiration d'un document du véhicule (carte grise, contrôle technique, antipollution, taxe de circulation ou carte verte), sauf s'il a déjà été renouvelé. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures, sinon les administrateurs et les responsables de location.",
         "message": "Un document de {plate} expire le {expiresOn}",
         "variants": {
           "registration": "La carte grise de {plate} expire le {expiresOn}",
@@ -35,7 +35,7 @@
       },
       "VEHICLE_SERVICE_DUE": {
         "title": "Entretien à prévoir",
-        "description": "Envoyée une fois lorsqu'un véhicule doit passer à l'entretien dans les 14 jours ou les 1000 km. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures.",
+        "description": "Envoyée une fois lorsqu'un véhicule doit passer à l'entretien dans les 14 jours ou les 1000 km. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures, sinon les administrateurs et les responsables de location.",
         "message": "{plate} doit passer à l'entretien",
         "variants": {
           "date": "{plate} doit passer à l'entretien avant le {dueOn}",
@@ -46,13 +46,13 @@
       },
       "VEHICLE_INSURANCE_EXPIRED": {
         "title": "Assurance expirée",
-        "description": "Envoyée lorsque l'assurance d'un véhicule a expiré sans renouvellement : le véhicule ne peut pas être remis tant qu'il n'est pas de nouveau assuré. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures.",
+        "description": "Envoyée lorsque l'assurance d'un véhicule a expiré sans renouvellement : le véhicule ne peut pas être remis tant qu'il n'est pas de nouveau assuré. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures, sinon les administrateurs et les responsables de location.",
         "message": "L'assurance {policy} de {plate} a expiré sans renouvellement : le véhicule ne peut pas être remis",
         "link": "/carRental/insurance?open={recordId}"
       },
       "VEHICLE_DOCUMENT_EXPIRED": {
         "title": "Document du véhicule expiré",
-        "description": "Envoyée lorsqu'un document du véhicule a expiré sans renouvellement : le véhicule ne peut pas être remis tant que le document n'est pas renouvelé. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures.",
+        "description": "Envoyée lorsqu'un document du véhicule a expiré sans renouvellement : le véhicule ne peut pas être remis tant que le document n'est pas renouvelé. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures, sinon les administrateurs et les responsables de location.",
         "message": "Un document de {plate} a expiré sans renouvellement",
         "variants": {
           "registration": "La carte grise de {plate} a expiré sans renouvellement",
@@ -65,7 +65,7 @@
       },
       "VEHICLE_DAMAGE_REPORTED": {
         "title": "Dommage signalé",
-        "description": "Envoyée lorsqu'un nouveau dommage est enregistré sur un véhicule, à la main ou lors du contrôle au départ ou au retour. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures.",
+        "description": "Envoyée lorsqu'un nouveau dommage est enregistré sur un véhicule, à la main ou lors du contrôle au départ ou au retour. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures, sinon les administrateurs et les responsables de location.",
         "message": "Nouveau dommage signalé sur {plate}",
         "variants": {
           "minor": "Nouveau dommage mineur signalé sur {plate}",
@@ -76,7 +76,7 @@
       },
       "VEHICLE_FINE_DUE": {
         "title": "Amende à payer",
-        "description": "Envoyée une fois lorsqu'une amende que votre entreprise doit payer est encore impayée et due dans les 7 jours. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures.",
+        "description": "Envoyée une fois lorsqu'une amende que votre entreprise doit payer est encore impayée et due dans les 7 jours. Destinataires : le personnel choisi pour les alertes dans les paramètres de la location de voitures, sinon les administrateurs et les responsables de location.",
         "message": "L'amende {reference} ({authority}) de {plate} est due le {dueOn} et n'est pas payée",
         "link": "/carRental/fines?open={recordId}"
       }
