@@ -16,6 +16,7 @@ export type VehicleDamage = DeletedData & OwnershipData & LifeCycleData & {
     severity: (typeof VEHICLE_DAMAGE_SEVERITIES)[number];
     description: string;
     photos?: Media[];
+    videos?: Media[];
     status: (typeof VEHICLE_DAMAGE_STATUSES)[number];
     estimatedCost?: number;
     repair?: VehicleMaintenanceSimple;

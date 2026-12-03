@@ -79,6 +79,7 @@ export type RentalVehicleCheck = {
     fuelLevel: (typeof RENTAL_FUEL_LEVELS)[number];
     notes?: string;
     photos?: Media[];
+    videos?: Media[];
 };
 
 /** Dates are local calendar dates (`YYYY-MM-DD`). */

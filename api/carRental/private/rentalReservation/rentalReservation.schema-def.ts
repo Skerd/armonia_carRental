@@ -100,7 +100,7 @@ export const RecordRentalPaymentFormDef = {
 export type RecordRentalPaymentFormType = InferCreateForm<typeof RecordRentalPaymentFormDef>;
 
 /**
- * The car leaves. Photos and the signature are uploaded first and sent as media
+ * The car leaves. Photos, videos and the signature are uploaded first and sent as media
  * ids. `acknowledgedDamages` are the car's open damage reports the customer saw.
  * Without a signature the agreement is still made; it is marked unsigned.
  */
@@ -110,6 +110,7 @@ export const HandoverRentalReservationFormDef = {
     fuelLevel:           {type: "enum", required: true, options: RENTAL_FUEL_LEVELS},
     notes:               {type: "string", required: false, max: RENTAL_NOTES_MAX},
     photos:              {type: "mediaIdArray", required: false},
+    videos:              {type: "mediaIdArray", required: false},
     acknowledgedDamages: {type: "objectIdArray", required: false},
     signature:           {type: "mediaId", required: false},
     signerName:          {type: "string", required: false, max: RENTAL_SIGNER_NAME_MAX},
@@ -138,6 +139,7 @@ const RentalNewDamageDef = {
     description:   {type: "string", required: true, min: 1, max: VEHICLE_RECORD_NOTES_MAX},
     estimatedCost: {type: "number", required: false, min: 0},
     photos:        {type: "mediaIdArray", required: false},
+    videos:        {type: "mediaIdArray", required: false},
 } as const;
 
 export const ReturnRentalReservationFormDef = {
@@ -148,6 +150,7 @@ export const ReturnRentalReservationFormDef = {
     damageNoted:  {type: "boolean", required: false},
     extraCharges: {type: "embeddedArray", required: false, items: RentalChargeDef, maxItems: RENTAL_CHARGES_MAX_ITEMS},
     photos:       {type: "mediaIdArray", required: false},
+    videos:       {type: "mediaIdArray", required: false},
     newDamages:   {type: "embeddedArray", required: false, items: RentalNewDamageDef, maxItems: RENTAL_NEW_DAMAGES_MAX_ITEMS},
 } as const;
 export type ReturnRentalReservationFormType = InferCreateForm<typeof ReturnRentalReservationFormDef>;

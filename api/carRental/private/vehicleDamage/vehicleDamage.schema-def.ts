@@ -7,6 +7,7 @@ export const VEHICLE_DAMAGE_SEVERITIES = ["minor", "moderate", "major"] as const
 /** Moved by actions only: a scheduled repair makes it `in_repair`, the repair's completion `repaired`. */
 export const VEHICLE_DAMAGE_STATUSES = ["open", "in_repair", "repaired"] as const;
 export const VEHICLE_DAMAGE_PHOTOS_MAX = 20;
+export const VEHICLE_DAMAGE_VIDEOS_MAX = 3;
 export const VEHICLE_DAMAGE_CLAIM_NUMBER_MAX = 64;
 
 /**
@@ -21,6 +22,7 @@ export const VehicleDamageSchemaDef = {
     severity:      {type: "enum", required: true, options: VEHICLE_DAMAGE_SEVERITIES},
     description:   {type: "string", required: true, min: 1, max: VEHICLE_RECORD_NOTES_MAX},
     photos:        {type: "mediaIdArray", required: false},
+    videos:        {type: "mediaIdArray", required: false},
     estimatedCost:     {type: "number", required: false, min: 0},
     insurance:         {type: "objectId", required: false},
     claimNumber:       {type: "string", required: false, max: VEHICLE_DAMAGE_CLAIM_NUMBER_MAX},
